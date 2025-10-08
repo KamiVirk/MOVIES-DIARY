@@ -47,15 +47,30 @@ $ npm run start:prod
 ## Run tests
 
 ```bash
-# unit tests
-$ npm run test
+# Run all unit tests
+$ npm test
 
-# e2e tests
+# Run tests in watch mode (auto-rerun on file changes)
+$ npm run test:watch
+
+# Run tests with coverage report
+$ npm run test:cov
+
+# Run end-to-end (E2E) tests
 $ npm run test:e2e
 
-# test coverage
-$ npm run test:cov
+# Debug tests (with Node inspector)
+$ npm run test:debug
 ```
+
+**Test Files Location:**
+- Unit tests: `src/**/*.spec.ts` - Tests for individual services and controllers
+- E2E tests: `test/*.e2e-spec.ts` - End-to-end integration tests
+
+**Testing Stack:**
+- Jest - Testing framework
+- @nestjs/testing - NestJS testing utilities
+- Supertest - HTTP assertions for E2E tests
 
 ## Deployment
 

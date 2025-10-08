@@ -30,21 +30,31 @@ pnpm-debug.log*
 /build
 *.tsbuildinfo
 tsconfig.build.tsbuildinfo
+*.js.map
 
 # NestJS cache
 .nest/
+.nestjs-cache/
 
 # ===============================
 # Testing & Coverage
 # ===============================
 /coverage
+/coverage-report
 *.coverage
 .nyc_output
 .jest-cache
+.jest-cache/
+
+# Test reports
+junit.xml
+test-report.html
+test-report.xml
 
 # E2E test results
 /test-results
 /playwright-report
+/e2e-results
 
 # ===============================
 # Logs

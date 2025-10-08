@@ -40,6 +40,65 @@ npm run dev
 ```
 Runs on http://localhost:3001
 
+## Running Tests
+
+### Backend Tests (NestJS)
+
+```bash
+cd backend
+
+# Run all unit tests
+npm test
+
+# Run tests in watch mode (auto-rerun on file changes)
+npm run test:watch
+
+# Run tests with coverage report
+npm run test:cov
+
+# Run end-to-end (E2E) tests
+npm run test:e2e
+
+# Debug tests
+npm run test:debug
+```
+
+**Test Files Location:**
+- Unit tests: `backend/src/**/*.spec.ts`
+- E2E tests: `backend/test/*.e2e-spec.ts`
+
+### Frontend Tests (Next.js)
+
+```bash
+cd frontend
+
+# Run all tests
+npm test
+
+# Run tests in watch mode (auto-rerun on file changes)
+npm run test:watch
+
+# Run tests with coverage report
+npm run test:coverage
+```
+
+**Test Files Location:**
+- Component tests: `frontend/src/app/**/__tests__/*.test.tsx`
+- API tests: `frontend/src/lib/__tests__/*.test.ts`
+
+### Run All Tests (Both Frontend & Backend)
+
+From the project root directory:
+
+```bash
+# Run sequentially
+(cd backend && npm test) && (cd frontend && npm test)
+
+# Or run in separate terminals
+# Terminal 1: cd backend && npm test
+# Terminal 2: cd frontend && npm test
+```
+
 ## Tech Stack
 
 **Backend (NestJS)**

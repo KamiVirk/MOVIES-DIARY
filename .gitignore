@@ -59,19 +59,36 @@ out/
 .nuxt/
 *.tsbuildinfo
 tsconfig.build.tsbuildinfo
+*.js.map
+*.d.ts.map
 
 # ===============================
 # Testing & Coverage
 # ===============================
 coverage/
+coverage-report/
 *.coverage
 .nyc_output/
 .jest-cache/
+jest-cache/
+
+# Test reports
+junit.xml
+test-report.html
+test-report.xml
+test-output/
+
+# Visual regression testing
 cypress/screenshots/
 cypress/videos/
 playwright-report/
 test-results/
 e2e-results/
+__diff_output__/
+.test-results/
+
+# Test snapshots (if needed to be ignored)
+# __snapshots__/
 
 # ===============================
 # Logs

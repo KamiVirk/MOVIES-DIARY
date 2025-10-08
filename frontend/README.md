@@ -20,6 +20,30 @@ Open [http://localhost:3001](http://localhost:3001) with your browser to see the
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
+## Running Tests
+
+This project uses Jest and React Testing Library for testing.
+
+```bash
+# Run all tests
+npm test
+
+# Run tests in watch mode (auto-rerun on file changes)
+npm run test:watch
+
+# Run tests with coverage report
+npm run test:coverage
+```
+
+**Test Files Location:**
+- Component tests: `src/app/**/__tests__/*.test.tsx`
+- API tests: `src/lib/__tests__/*.test.ts`
+
+**Testing Stack:**
+- Jest - Testing framework
+- React Testing Library - Component testing utilities
+- @testing-library/jest-dom - Custom matchers
+
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
 ## Learn More
