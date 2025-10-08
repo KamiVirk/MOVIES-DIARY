@@ -15,14 +15,24 @@ export class MoviesController {
   constructor(private readonly moviesService: MoviesService) {}
 
   @Get('search')
-  async search(@Query('q') q: string) {
-    const results = await this.moviesService.search(q);
-    return { results };
+  async search(
+    @Query('q') q: string,
+    @Query('page') page?: string,
+    @Query('limit') limit?: string,
+  ) {
+    const pageNum = page ? parseInt(page, 10) : 1;
+    const limitNum = limit ? parseInt(limit, 10) : 10;
+    return await this.moviesService.search(q, pageNum, limitNum);
   }
 
   @Get('favorites')
-  getFavorites() {
-    return { favorites: this.moviesService.listFavorites() };
+  getFavorites(
+    @Query('page') page?: string,
+    @Query('limit') limit?: string,
+  ) {
+    const pageNum = page ? parseInt(page, 10) : 1;
+    const limitNum = limit ? parseInt(limit, 10) : 12;
+    return this.moviesService.listFavorites(pageNum, limitNum);
   }
 
   @Post('favorites')
