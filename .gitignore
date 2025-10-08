@@ -1,0 +1,302 @@
+# ==========================================
+# ROOT .gitignore for MOVIES-DIARY Project
+# ==========================================
+
+# ===============================
+# Environment Variables & Secrets
+# ===============================
+# CRITICAL: Never commit these files
+.env
+.env.local
+.env.*.local
+.env.development
+.env.test
+.env.production
+.env.staging
+*.env
+.env.backup
+
+# Secrets and credentials
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.cer
+*.crt
+*.der
+config/secrets.json
+aws-credentials.json
+
+# ===============================
+# Dependencies
+# ===============================
+node_modules/
+bower_components/
+jspm_packages/
+vendor/
+
+# Package manager files
+package-lock.json.bak
+yarn.lock.bak
+pnpm-lock.yaml.bak
+.pnpm-store/
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+.pnp
+.pnp.*
+
+# ===============================
+# Build Output & Artifacts
+# ===============================
+dist/
+build/
+out/
+.next/
+.nuxt/
+*.tsbuildinfo
+tsconfig.build.tsbuildinfo
+
+# ===============================
+# Testing & Coverage
+# ===============================
+coverage/
+*.coverage
+.nyc_output/
+.jest-cache/
+cypress/screenshots/
+cypress/videos/
+playwright-report/
+test-results/
+e2e-results/
+
+# ===============================
+# Logs
+# ===============================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime logs
+combined.log
+error.log
+access.log
+winston-*.log
+
+# ===============================
+# Operating System Files
+# ===============================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+.nfs*
+
+# ===============================
+# IDE & Editor Files
+# ===============================
+# VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# JetBrains IDEs (WebStorm, IntelliJ, etc.)
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.idea_modules/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+Session.vim
+Sessionx.vim
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ===============================
+# Temporary Files & Cache
+# ===============================
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*.cache
+.sass-cache/
+.parcel-cache/
+.cache/
+.eslintcache
+.stylelintcache
+.npm/
+.node_repl_history
+.turbo/
+
+# ===============================
+# Database Files
+# ===============================
+*.sqlite
+*.sqlite3
+*.db
+*.sql.gz
+*.dump
+data/
+db.json
+*.mdf
+*.ldf
+
+# ===============================
+# Docker
+# ===============================
+docker-compose.override.yml
+.docker/
+*.dockerfile.bak
+.dockerignore.bak
+
+# ===============================
+# Cloud & Deployment
+# ===============================
+# Vercel
+.vercel
+.vercel/*
+
+# AWS
+.aws/
+.elasticbeanstalk/
+*.pem
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# Kubernetes
+*.kubeconfig
+
+# ===============================
+# Miscellaneous
+# ===============================
+# Compiled binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Generated files
+generated/
+.generated/
+*.generated.*
+
+# Backup files
+*.backup
+backup/
+
+# Debug files
+debug/
+*.debug
+
+# Local configuration overrides
+local.json
+config.local.json
+
+# ===============================
+# Project-Specific
+# ===============================
+# Backend compiled output
+backend/dist/
+backend/.nest/
+
+# Frontend build output
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# Documentation (if auto-generated)
+docs/.vuepress/dist/
+docs/_book/
+
+# ===============================
+# Security & Audit
+# ===============================
+# Audit logs
+audit-log.json
+security-report.html
+
+# Certificate files
+certificates/
+ssl/
+
+# ===============================
+# CI/CD
+# ===============================
+.github/secrets/
+.gitlab-ci-local/
+
+# ===============================
+# Analytics & Monitoring
+# ===============================
+.sentry/
+sentry.properties
+
+# ===============================
+# END OF .gitignore
+# ===============================
+
